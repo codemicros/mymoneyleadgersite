@@ -1,0 +1,9 @@
+{
+  "name": "My Money Ledger",
+  "short_name": "Money Ledger",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFEFD",
+  "theme_color": "#248960",
+  "icons": [{ "src": "/assets/app-icon.png", "sizes": "240x240", "type": "image/png" }]
+}

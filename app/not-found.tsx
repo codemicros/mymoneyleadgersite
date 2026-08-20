@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound() { return <section className="not-found section-pad"><div className="shell narrow-shell"><p className="eyebrow">404</p><h1>That ledger page is not here.</h1><p>Return to My Money Ledger or explore the product features.</p><div className="not-found-links"><Link className="primary-button" href="/">Back to home</Link><Link className="text-link" href="/features">Explore features</Link></div></div></section>; }
